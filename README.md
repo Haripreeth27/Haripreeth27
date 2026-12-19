@@ -1,4 +1,4 @@
-<img src="assets/banner.svg" alt="M Hari Preeth, B.Tech CSE (AI and ML), SRM Institute of Science and Technology" width="100%">
+<img src="assets/header.svg" alt="M Hari Preeth, B.Tech CSE (AI and ML), SRM Institute of Science and Technology" width="100%">
 
 I'm a second-year computer science student specializing in AI and ML. I work across backend, database and interface.
 
