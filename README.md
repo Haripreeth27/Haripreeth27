@@ -1,6 +1,8 @@
 <img src="assets/header.svg" alt="M Hari Preeth, B.Tech CSE (AI and ML), SRM Institute of Science and Technology" width="100%">
 
-I'm a second-year computer science student specializing in AI and ML. I work across backend, database and interface.
+I'm a second-year computer science student specializing in AI and ML. I work across backend, database and interface, and I'm working towards a career as a software engineer in AI and machine learning.
+
+**[Connect with me on LinkedIn](https://www.linkedin.com/in/hari-preeth2007)**
 
 ## Projects
 
@@ -41,11 +43,19 @@ Trapple is a team product, so its code is private. I'm happy to walk you through
 **Artificial Intelligence Intern, CodeAlpha**<br>
 Built a question-answering tool using TF-IDF and cosine similarity, and a translation tool covering six languages. Both are Python web apps made with Streamlit.
 
+## Certifications and job simulations
+
+| Program | Provider | Completed | What it covered |
+| :-- | :-- | :-- | :-- |
+| **JPMorgan Chase & Co. Software Engineering** (virtual job simulation) | Forage | July 2026 | REST APIs, Spring Boot, Apache Kafka, JPA and H2 |
+| **Siemens Project Manager** (virtual job simulation) | Forage | July 2026 | KPIs, project dashboards and progress tracking |
+| **Gemini Certified Student** | Google Gemini | July 2026 | Student certification, valid to July 2029 |
+
 ## Technical skills
 
 | Area | Skills |
 | :-- | :-- |
-| **Languages** | Java, TypeScript, Python, SQL |
+| **Languages** | Java, Python, C++, TypeScript, SQL |
 | **Backend** | Spring Boot, REST APIs, JWT authentication, role-based access |
 | **Frontend** | React, Tailwind CSS |
 | **Databases** | PostgreSQL, Supabase, Flyway migrations |
@@ -63,10 +73,12 @@ Practised through weekly problem sets in Java:
 ## Education
 
 **B.Tech, Computer Science and Engineering (AI and ML specialization)**<br>
-SRM Institute of Science and Technology, second year
+SRM Institute of Science and Technology, August 2025 to present
 
 ## Work with me
 
 **Companies:** if a process still runs on spreadsheets, I'd like to hear about it.
 
 **Recruiters:** I'm open to software engineering internships.
+
+**Reach me:** [linkedin.com/in/hari-preeth2007](https://www.linkedin.com/in/hari-preeth2007)
