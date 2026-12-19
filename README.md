@@ -1,8 +1,10 @@
-<img src="assets/banner.svg" alt="M Hari Preeth. I build software that companies run on." width="100%">
+<img src="assets/banner.svg" alt="M Hari Preeth, B.Tech CSE (AI and ML), SRM Institute of Science and Technology" width="100%">
 
-I'm a second-year computer science student who builds full business systems: backend, database and interface. My main project is **Trapple**, a corporate travel platform.
+I'm a second-year computer science student specializing in AI and ML. I work across backend, database and interface.
 
-## Trapple
+## Projects
+
+### Trapple
 
 **One system for company travel, in place of spreadsheets and email threads.** Employees request trips, managers decide, the travel desk books, and leadership sees where the money went.
 
@@ -42,10 +44,6 @@ Trapple is a team product, so its code is private. I'm happy to walk you through
 | **Backend** | Spring Boot, PostgreSQL, Supabase |
 | **Frontend** | React, Tailwind CSS |
 | **AI and data** | scikit-learn, Streamlit |
-
-## Also on this profile
-
-[FAQ Chatbot](https://github.com/Haripreeth27/CodeAlpha_FAQChatbot) and [Language Translator](https://github.com/Haripreeth27/CodeAlpha_LanguageTranslator), from my AI internship at CodeAlpha, and my [Java coursework](https://github.com/Haripreeth27?tab=repositories&q=step).
 
 ## Work with me
 
