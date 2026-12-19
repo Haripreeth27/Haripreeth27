@@ -36,14 +36,34 @@ I'm a second-year computer science student specializing in AI and ML. I work acr
 
 Trapple is a team product, so its code is private. I'm happy to walk you through it.
 
-## Toolkit
+## Experience
 
-| Area | Tools |
+**Artificial Intelligence Intern, CodeAlpha**<br>
+Built a question-answering tool using TF-IDF and cosine similarity, and a translation tool covering six languages. Both are Python web apps made with Streamlit.
+
+## Technical skills
+
+| Area | Skills |
 | :-- | :-- |
 | **Languages** | Java, TypeScript, Python, SQL |
-| **Backend** | Spring Boot, PostgreSQL, Supabase |
+| **Backend** | Spring Boot, REST APIs, JWT authentication, role-based access |
 | **Frontend** | React, Tailwind CSS |
-| **AI and data** | scikit-learn, Streamlit |
+| **Databases** | PostgreSQL, Supabase, Flyway migrations |
+| **AI and data** | scikit-learn, TF-IDF, Streamlit |
+| **Tools** | Git, GitHub, Docker |
+
+## Computer science foundations
+
+Practised through weekly problem sets in Java:
+
+- **Object-oriented design:** encapsulation, interfaces, polymorphism, method overriding
+- **Data structures:** arrays, strings, hash maps and sets, linked lists, stacks, queues
+- **Algorithms:** binary search, two pointers, and bubble, selection, insertion and counting sort
+
+## Education
+
+**B.Tech, Computer Science and Engineering (AI and ML specialization)**<br>
+SRM Institute of Science and Technology, second year
 
 ## Work with me
 
